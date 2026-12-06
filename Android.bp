@@ -10968,29 +10968,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libAncFilter",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/libAncFilter.so",
-            ],
-            shared_libs: [
-                "libm",
-                "libdl",
-                "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libCS",
     owner: "oneplus",
     strip: {
@@ -11326,30 +11303,6 @@ cc_prebuilt_library_shared {
                 "libdl",
                 "liblog",
                 "libm",
-                "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libQnnHtpV75CalculatorStub",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/libQnnHtpV75CalculatorStub.so",
-            ],
-            shared_libs: [
-                "libcdsprpc",
-                "libm",
-                "libdl",
                 "libc",
             ],
         },
@@ -11702,31 +11655,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libarcsoft_scbokeh_video",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/libarcsoft_scbokeh_video.so",
-            ],
-            shared_libs: [
-                "libmpbase",
-                "liblog",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libarcsoft_triple_sat",
     owner: "oneplus",
     strip: {
@@ -11824,56 +11752,6 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/libc++_shared.so",
             ],
             shared_libs: [
-                "libc",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcalculator",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/libcalculator.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcdsprpc",
-                "libm",
-                "libc",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcalculator_htp",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/libcalculator_htp.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcdsprpc",
-                "libm",
                 "libc",
                 "libdl",
             ],
@@ -12953,15 +12831,6 @@ prebuilt_rfsa {
 }
 
 prebuilt_rfsa {
-    name: "odm_lib_rfsa_adsp_libCalculator_skel_so",
-    filename: "libCalculator_skel.so",
-    owner: "oneplus",
-    src: "proprietary/odm/lib/rfsa/adsp/libCalculator_skel.so",
-    relative_install_path: "adsp",
-    device_specific: true,
-}
-
-prebuilt_rfsa {
     name: "odm_lib_rfsa_adsp_libQnnHtpV75_so",
     filename: "libQnnHtpV75.so",
     owner: "oneplus",
@@ -12984,33 +12853,6 @@ prebuilt_rfsa {
     filename: "libarc_htp_driver_skel.so",
     owner: "oneplus",
     src: "proprietary/odm/lib/rfsa/adsp/libarc_htp_driver_skel.so",
-    relative_install_path: "adsp",
-    device_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "odm_lib_rfsa_adsp_libcalculator_skel_so",
-    filename: "libcalculator_skel.so",
-    owner: "oneplus",
-    src: "proprietary/odm/lib/rfsa/adsp/libcalculator_skel.so",
-    relative_install_path: "adsp",
-    device_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "odm_lib_rfsa_adsp_libhvxFaceBeautyPre_skel_so",
-    filename: "libhvxFaceBeautyPre_skel.so",
-    owner: "oneplus",
-    src: "proprietary/odm/lib/rfsa/adsp/libhvxFaceBeautyPre_skel.so",
-    relative_install_path: "adsp",
-    device_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "odm_lib_rfsa_adsp_libktveffect_so",
-    filename: "libktveffect.so",
-    owner: "oneplus",
-    src: "proprietary/odm/lib/rfsa/adsp/libktveffect.so",
     relative_install_path: "adsp",
     device_specific: true,
 }

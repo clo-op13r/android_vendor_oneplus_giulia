@@ -58,9 +58,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/arcsat_fusion.config:$(TARGET_COPY_OUT_ODM)/etc/camera/arcsat_fusion.config \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/arcsoft_eis_configure:$(TARGET_COPY_OUT_ODM)/etc/camera/arcsoft_eis_configure \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/camera_engmode.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/camera_engmode.xml \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/capture_bokeh_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_bokeh_params.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/capture_lutportrait_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_lutportrait_params.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/capture_neonportrait_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_neonportrait_params.json \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/cfr_bin/CFR_s5kjn5_giulia.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_s5kjn5_giulia.bin \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/conf_tuning_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/conf_tuning_params.json \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/config/camera_unit_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/camera_unit_config \
@@ -80,24 +77,10 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/config/video_beauty_default_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/video_beauty_default_config \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/eis_camera.vcfg:$(TARGET_COPY_OUT_ODM)/etc/camera/eis_camera.vcfg \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/facerestore/InitParams.json:$(TARGET_COPY_OUT_ODM)/etc/camera/facerestore/InitParams.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/fb_default:$(TARGET_COPY_OUT_ODM)/etc/camera/fb_default \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/fwk_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/fwk_config.json \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/mvg_sat_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/mvg_sat_config.json \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/oplus_camera_algo_traversal_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/oplus_camera_algo_traversal_config.json \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/oplus_eis_camera.vcfg:$(TARGET_COPY_OUT_ODM)/etc/camera/oplus_eis_camera.vcfg \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/pfb_bin/BeardSharp.frag:$(TARGET_COPY_OUT_ODM)/etc/camera/pfb_bin/BeardSharp.frag \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/pfb_bin/BeardSharp.vert:$(TARGET_COPY_OUT_ODM)/etc/camera/pfb_bin/BeardSharp.vert \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/pfb_bin/SkinCalcHue.frag:$(TARGET_COPY_OUT_ODM)/etc/camera/pfb_bin/SkinCalcHue.frag \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/pfb_bin/SkinCalcHue.vert:$(TARGET_COPY_OUT_ODM)/etc/camera/pfb_bin/SkinCalcHue.vert \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/pfb_bin/SkinColorBlur.frag:$(TARGET_COPY_OUT_ODM)/etc/camera/pfb_bin/SkinColorBlur.frag \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/pfb_bin/SkinColorBlur.vert:$(TARGET_COPY_OUT_ODM)/etc/camera/pfb_bin/SkinColorBlur.vert \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/pfb_bin/SkinColorUnify.frag:$(TARGET_COPY_OUT_ODM)/etc/camera/pfb_bin/SkinColorUnify.frag \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/pfb_bin/SkinColorUnify.vert:$(TARGET_COPY_OUT_ODM)/etc/camera/pfb_bin/SkinColorUnify.vert \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/pfb_bin/SkinHueUnify.frag:$(TARGET_COPY_OUT_ODM)/etc/camera/pfb_bin/SkinHueUnify.frag \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/pfb_bin/SkinHueUnify.vert:$(TARGET_COPY_OUT_ODM)/etc/camera/pfb_bin/SkinHueUnify.vert \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/selfbokehParam.json:$(TARGET_COPY_OUT_ODM)/etc/camera/selfbokehParam.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/settings_fdc.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/settings_fdc.txt \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/settings_fdc_lite.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/settings_fdc_lite.txt \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/spectrum_test_data_golden:$(TARGET_COPY_OUT_ODM)/etc/camera/spectrum_test_data_golden \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/tonemap/list.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/tonemap/list.txt \
     vendor/oneplus/giulia/proprietary/odm/etc/display/cwb_weightspos.json:$(TARGET_COPY_OUT_ODM)/etc/display/cwb_weightspos.json \
@@ -186,7 +169,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/FW_S3910_BOE_HBP_FAE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/FW_S3910_BOE_HBP_FAE.img \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/GloveDetect.tflite:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/GloveDetect.tflite \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/LIB_S3910_BOE_HBP_TS_ALGO.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/LIB_S3910_BOE_HBP_TS_ALGO.so \
-    vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/LIB_S3910_BOE_HBP_TS_ALGO_HWASAN.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/LIB_S3910_BOE_HBP_TS_ALGO_HWASAN.so \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/LIB_S3910_BOE_HBP_TS_HAL.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/LIB_S3910_BOE_HBP_TS_HAL.so \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/LIMIT_S3910_BOE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/LIMIT_S3910_BOE.img \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/LIMIT_S3910_BOE_AGING.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/LIMIT_S3910_BOE_AGING.img \
@@ -710,7 +692,6 @@ PRODUCT_PACKAGES += \
     camera.oemlayer \
     lib2DSlender \
     libAF \
-    libAncFilter \
     libCS \
     libDeVIS \
     libEIS \
@@ -724,7 +705,6 @@ PRODUCT_PACKAGES += \
     libQnnGpu \
     libQnnHtp \
     libQnnHtpPrepare \
-    libQnnHtpV75CalculatorStub \
     libQnnHtpV75Stub \
     libQnnSystem \
     lib_rectify \
@@ -738,13 +718,10 @@ PRODUCT_PACKAGES += \
     libarcsoft_dual_zoomtranslator \
     libarcsoft_mcxmflpolicy \
     libarcsoft_qnnhtp \
-    libarcsoft_scbokeh_video \
     libarcsoft_triple_sat \
     libarcsoft_triple_zoomtranslator \
     libarcsoft_videoautozoom \
     libc++_shared \
-    libcalculator \
-    libcalculator_htp \
     libcvface_api \
     libdisplayaidlapis \
     libdisplaycolorfeature \
@@ -785,13 +762,9 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.camera_rfi-V1-service-impl \
     vendor.oplus.hardware.sendextcamcmd-V1-service-impl \
     odm_lib_rfsa_adsp_capi_v3_oprec_so \
-    odm_lib_rfsa_adsp_libCalculator_skel_so \
     odm_lib_rfsa_adsp_libQnnHtpV75_so \
     odm_lib_rfsa_adsp_libQnnHtpV75Skel_so \
     odm_lib_rfsa_adsp_libarc_htp_driver_skel_so \
-    odm_lib_rfsa_adsp_libcalculator_skel_so \
-    odm_lib_rfsa_adsp_libhvxFaceBeautyPre_skel_so \
-    odm_lib_rfsa_adsp_libktveffect_so \
     odm_lib_rfsa_adsp_libsixth_rx_v3_so \
     odm_lib_rfsa_adsp_nlc_bgth_v1_5_so \
     EuiccGoogle \
