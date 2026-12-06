@@ -57,26 +57,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/Vega_Track_Animals_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_Animals_Gray.model \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/arcsat_fusion.config:$(TARGET_COPY_OUT_ODM)/etc/camera/arcsat_fusion.config \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/arcsoft_eis_configure:$(TARGET_COPY_OUT_ODM)/etc/camera/arcsoft_eis_configure \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/lmt/SCLut0:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/lmt/SCLut0 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/lmt/SCLut1:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/lmt/SCLut1 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/lmt/SCLut2:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/lmt/SCLut2 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/lmt/SCLut3:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/lmt/SCLut3 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/lmt/SCLut4:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/lmt/SCLut4 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/lmt/SCLut5:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/lmt/SCLut5 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/lmt/SCLut6:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/lmt/SCLut6 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/lmt/SCLut7:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/lmt/SCLut7 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/lmt/SCLut8:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/lmt/SCLut8 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/odt/ODT_Dolby:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/odt/ODT_Dolby \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/odt/ODT_Photo:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/odt/ODT_Photo \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/odt/ODT_Pre:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/odt/ODT_Pre \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/odt/ODT_Video:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/odt/ODT_Video \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/setting/Ditherout:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/Ditherout \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/setting/FromXml:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/FromXml \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/setting/SimTool.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/SimTool.ini \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/vig/VigTab_Main:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/vig/VigTab_Main \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/vig/VigTab_Tele:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/vig/VigTab_Tele \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/vig/VigTab_UTele:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/vig/VigTab_UTele \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/basictone/vig/VigTab_Wide:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/vig/VigTab_Wide \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/camera_engmode.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/camera_engmode.xml \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/capture_bokeh_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_bokeh_params.json \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/capture_lutportrait_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_lutportrait_params.json \
@@ -100,30 +80,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/config/video_beauty_default_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/video_beauty_default_config \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/eis_camera.vcfg:$(TARGET_COPY_OUT_ODM)/etc/camera/eis_camera.vcfg \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/facerestore/InitParams.json:$(TARGET_COPY_OUT_ODM)/etc/camera/facerestore/InitParams.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/facesr_hd_composite_ff_4.3.20_qcom8650_qnn_segqnn_qnn2.13.1_qualitybin.model:$(TARGET_COPY_OUT_ODM)/etc/camera/facesr_hd_composite_ff_4.3.20_qcom8650_qnn_segqnn_qnn2.13.1_qualitybin.model \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/fb_default:$(TARGET_COPY_OUT_ODM)/etc/camera/fb_default \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/LMT_6_D65_33.cube:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/LMT_6_D65_33.cube \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/ODT_2020_PQ10000nits-P3_srgb,roll-off_33_ver5.cube:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/ODT_2020_PQ10000nits-P3_srgb,roll-off_33_ver5.cube \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/VigTab_Main:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/VigTab_Main \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/VigTab_Tele:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/VigTab_Tele \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/VigTab_UTele:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/VigTab_UTele \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/VigTab_Wide:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/VigTab_Wide \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/dolby_preview_3dlut.cube:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/dolby_preview_3dlut.cube \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/empty_33.cube:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/empty_33.cube \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/FromXml:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/FromXml \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/LMTLut0:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/LMTLut0 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/LMTLut1:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/LMTLut1 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/ODT_Photo:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/ODT_Photo \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/SCLut0:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/SCLut0 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/SCLut1:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/SCLut1 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/SCLut2:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/SCLut2 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/SCLut3:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/SCLut3 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/SCLut4:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/SCLut4 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/SCLut5:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/SCLut5 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/SCLut6:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/SCLut6 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/SCLut7:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/SCLut7 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/SCLut8:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/SCLut8 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/filters_lut/masterlut/SimTool.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/filters_lut/masterlut/SimTool.ini \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/fwk_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/fwk_config.json \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/mvg_sat_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/mvg_sat_config.json \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/oplus_camera_algo_traversal_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/oplus_camera_algo_traversal_config.json \
@@ -740,17 +697,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     vendor.qti.hardware.qdutils_disp@1.0 \
-    libQnnHtp.aiboost \
-    libQnnHtpPrepare.aiboost \
-    libQnnHtpV75Stub.aiboost \
-    libQnnSystem.aiboost \
-    libQnnHtpV75Skel.signed.aiframe \
-    libQnnHtpV75Skel.unsigned.aiframe \
-    libQnnHtp.aiframe \
-    libQnnHtpPrepare.aiframe \
-    libQnnHtpV75Stub.aiframe \
-    libQnnSystem.aiframe \
-    libaiboost_qnn_external_delegate \
     com.qti.sensor.imx355 \
     com.qti.sensor.imx480 \
     com.qti.sensor.imx906 \
@@ -765,13 +711,10 @@ PRODUCT_PACKAGES += \
     lib2DSlender \
     libAF \
     libAncFilter \
-    libBasicTonePhoto \
     libCS \
     libDeVIS \
     libEIS \
-    libEISLive \
     libHIS \
-    libImageWarpMask \
     libODNN \
     libOGLManager \
     libOplusPDCore \
@@ -783,31 +726,16 @@ PRODUCT_PACKAGES += \
     libQnnHtpPrepare \
     libQnnHtpV75CalculatorStub \
     libQnnHtpV75Stub \
-    libQnnSaver \
     libQnnSystem \
-    libSNPE \
-    libSnpeHta \
-    libSnpeHtpPrepare \
-    libSnpeHtpV75Stub \
     lib_rectify \
     libaecCustom \
     libaecCustomParamParser \
     libafCustomParamParser \
-    libaiboost \
     libaisal \
     libalogencrypt \
-    libancbase_rt_fusion \
-    libarc.fusion \
     libarc.ion \
-    libarcsoft_ai_moon \
     libarcsoft_dual_sat \
     libarcsoft_dual_zoomtranslator \
-    libarcsoft_dualcam_bokeh_api \
-    libarcsoft_dualcam_refocus_left \
-    libarcsoft_dualcam_refocus_preview \
-    libarcsoft_dualcam_refocus_uw \
-    libarcsoft_long_exposure_capture \
-    libarcsoft_long_exposure_preview \
     libarcsoft_mcxmflpolicy \
     libarcsoft_qnnhtp \
     libarcsoft_scbokeh_video \
@@ -817,8 +745,6 @@ PRODUCT_PACKAGES += \
     libc++_shared \
     libcalculator \
     libcalculator_htp \
-    libcreateFDCLitecachebin \
-    libcreateFDCcachebin \
     libcvface_api \
     libdisplayaidlapis \
     libdisplaycolorfeature \
@@ -830,7 +756,6 @@ PRODUCT_PACKAGES += \
     libdualcam_video_optical_zoom \
     libextensionlayer \
     libfovctrl \
-    libhta_hexagon_runtime_snpe \
     libhwconfigurationutil \
     libhybridraw_datas \
     libhybridraw_tuningparams \
@@ -838,30 +763,20 @@ PRODUCT_PACKAGES += \
     libmvgcommon \
     libocce3a \
     liboemconfigurationutil \
-    liboplusblur_capture_api \
     liboprec_audrec \
     liboprec_audrec_wrapper \
     libpdCustomParamParser \
-    libportrait_repair_qnn \
     libremosaic_wrapper \
     libremosaiclib_s5k3p9 \
     libremosaiclib_s5kjn1 \
-    librmsclib1 \
-    libroi \
     libsat \
-    libsdk_sr \
-    libsdk_sr_ref \
-    libsegmentPrePostProc \
     libsharebuffer \
     libsharebuffer_impl \
     libssd_det \
-    libstblur_api \
-    libstblur_capture_api \
     libtensorflowlite_oplus \
     libtfa98xx \
     libthirdcapability \
     libtrace \
-    libtriplecam_image_optical_zoom \
     libtriplecam_optical_zoom_control \
     libtriplecam_video_optical_zoom \
     libvega_common \
@@ -869,14 +784,10 @@ PRODUCT_PACKAGES += \
     libzlib \
     vendor.oplus.hardware.camera_rfi-V1-service-impl \
     vendor.oplus.hardware.sendextcamcmd-V1-service-impl \
-    odm_lib_rfsa_adsp_aiboost_signed_libQnnHtpV75Skel_so \
-    odm_lib_rfsa_adsp_aiboost_signed_libaiboostubwc_skel_so \
     odm_lib_rfsa_adsp_capi_v3_oprec_so \
     odm_lib_rfsa_adsp_libCalculator_skel_so \
     odm_lib_rfsa_adsp_libQnnHtpV75_so \
     odm_lib_rfsa_adsp_libQnnHtpV75Skel_so \
-    odm_lib_rfsa_adsp_libQnnSaver_so \
-    odm_lib_rfsa_adsp_libSnpeHtpV75Skel_so \
     odm_lib_rfsa_adsp_libarc_htp_driver_skel_so \
     odm_lib_rfsa_adsp_libcalculator_skel_so \
     odm_lib_rfsa_adsp_libhvxFaceBeautyPre_skel_so \
