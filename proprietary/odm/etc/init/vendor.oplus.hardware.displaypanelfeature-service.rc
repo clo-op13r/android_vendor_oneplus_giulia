@@ -19,12 +19,7 @@ on early-boot
     chown root root /sys/kernel/oplus_display/panel_id
     chown root root /sys/kernel/oplus_display/panel_serial_number
 
-    chmod 0666 /sys/kernel/tracing/events/sde/enable
-    chmod 0666 /sys/kernel/tracing/events/sde/tracing_mark_write/enable
-    chmod 0666 /sys/kernel/tracing/events/sde/sde_evtlog/enable
     chmod 0666 /sys/class/kgsl/kgsl-3d0/snapshot/snapshot_control
-
-    write /sys/kernel/tracing/events/sde/enable 1
 
 service displaypanelfeature-service /odm/bin/hw/vendor.oplus.hardware.displaypanelfeature-service
     class hal animation
