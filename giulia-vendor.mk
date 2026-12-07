@@ -70,6 +70,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/etc/displaycolorfeaturecfg.xml:$(TARGET_COPY_OUT_ODM)/etc/displaycolorfeaturecfg.xml \
     vendor/oneplus/giulia/proprietary/odm/etc/dolby/display/dolby_vision.cfg:$(TARGET_COPY_OUT_ODM)/etc/dolby/display/dolby_vision.cfg \
     vendor/oneplus/giulia/proprietary/odm/etc/dolby/dolby_vision.cfg:$(TARGET_COPY_OUT_ODM)/etc/dolby/dolby_vision.cfg \
+    vendor/oneplus/giulia/proprietary/odm/etc/fusionlight_profile/fusionlight_Main_1_3.json:$(TARGET_COPY_OUT_ODM)/etc/fusionlight_profile/fusionlight_Main_1_3.json \
     vendor/oneplus/giulia/proprietary/odm/etc/init/hw/init.oplus.display.rc:$(TARGET_COPY_OUT_ODM)/etc/init/hw/init.oplus.display.rc \
     vendor/oneplus/giulia/proprietary/odm/etc/init/init.audio.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.audio.rc \
     vendor/oneplus/giulia/proprietary/odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc \
@@ -136,6 +137,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/etc/wifi/kiwi/bdwlan.b0i:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/bdwlan.b0i \
     vendor/oneplus/giulia/proprietary/odm/etc/wifi/kiwi/bdwlan.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/bdwlan.elf \
     vendor/oneplus/giulia/proprietary/odm/etc/wifi/kiwi/regdb.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/regdb.bin \
+    vendor/oneplus/giulia/proprietary/odm/firmware/fastchg/bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/bms_heating_config.txt \
+    vendor/oneplus/giulia/proprietary/odm/firmware/fastchg/silicon_x24_smart_chg_config_table.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/silicon_x24_smart_chg_config_table.txt \
     vendor/oneplus/giulia/proprietary/odm/firmware/sipa.bin:$(TARGET_COPY_OUT_ODM)/firmware/sipa.bin \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/FW_S3910_BOE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/FW_S3910_BOE.img \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/FW_S3910_BOE_FAE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/FW_S3910_BOE_FAE.img \
@@ -179,15 +182,12 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/mvg_sat_config.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/mvg_sat_config.json \
     vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/oplus_camera_algo_traversal_config.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/oplus_camera_algo_traversal_config.json \
     vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/oplus_eis_camera.vcfg:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/oplus_eis_camera.vcfg \
-    vendor/oneplus/giulia/proprietary/odm/giulia/etc/fusionlight_profile/fusionlight_Main_1_3.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/fusionlight_profile/fusionlight_Main_1_3.json \
     vendor/oneplus/giulia/proprietary/odm/giulia/etc/sensor/config/json_list:$(TARGET_COPY_OUT_ODM)/giulia/etc/sensor/config/json_list \
     vendor/oneplus/giulia/proprietary/odm/giulia/etc/sensor/config/lanai_mtp_bmp5_0.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/sensor/config/lanai_mtp_bmp5_0.json \
     vendor/oneplus/giulia/proprietary/odm/giulia/etc/sensor/config/lanai_mtp_mmc56x3x.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/sensor/config/lanai_mtp_mmc56x3x.json \
     vendor/oneplus/giulia/proprietary/odm/giulia/etc/sensor/sensor_config.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/sensor/sensor_config.json \
     vendor/oneplus/giulia/proprietary/odm/giulia/firmware/fastchg/23867/charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/giulia/firmware/fastchg/23867/charging_hyper_mode_config.txt \
-    vendor/oneplus/giulia/proprietary/odm/giulia/firmware/fastchg/bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/giulia/firmware/fastchg/bms_heating_config.txt \
     vendor/oneplus/giulia/proprietary/odm/giulia/firmware/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/giulia/firmware/fastchg/charging_thermal_config_default.txt \
-    vendor/oneplus/giulia/proprietary/odm/giulia/firmware/fastchg/silicon_x24_smart_chg_config_table.txt:$(TARGET_COPY_OUT_ODM)/giulia/firmware/fastchg/silicon_x24_smart_chg_config_table.txt \
     vendor/oneplus/giulia/proprietary/odm/giulia/firmware/fastchg/smart_chg_config_table.txt:$(TARGET_COPY_OUT_ODM)/giulia/firmware/fastchg/smart_chg_config_table.txt \
     vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/awb_parameter_qtech_s5kjn5_tele.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/awb_parameter_qtech_s5kjn5_tele.bin \
     vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/awb_parameter_sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/awb_parameter_sunny_imx355.bin \
@@ -235,10 +235,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/sensor/sensor_config.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/sensor/sensor_config.json \
     vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/23851/charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/23851/charging_hyper_mode_config.txt \
     vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/23851/silicon_x24_charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/23851/silicon_x24_charging_hyper_mode_config.txt \
-    vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/bms_heating_config.txt \
     vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/charging_thermal_config_default.txt \
     vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/silicon_x24_bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/silicon_x24_bms_heating_config.txt \
-    vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/silicon_x24_smart_chg_config_table.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/silicon_x24_smart_chg_config_table.txt \
     vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/awb_parameter_sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/awb_parameter_sunny_imx355.bin \
     vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/awb_parameter_sunny_imx480.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/awb_parameter_sunny_imx480.bin \
     vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/awb_parameter_sunny_imx906.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/awb_parameter_sunny_imx906.bin \
