@@ -49,38 +49,20 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/etc/acdbdata/up_ve_enpuv4_hh.eai:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/up_ve_enpuv4_hh.eai \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/AiFace.json:$(TARGET_COPY_OUT_ODM)/etc/camera/AiFace.json \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/BodySeg.json:$(TARGET_COPY_OUT_ODM)/etc/camera/BodySeg.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/CameraHWConfiguration.config:$(TARGET_COPY_OUT_ODM)/etc/camera/CameraHWConfiguration.config \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/CameraOemConfiguration.config:$(TARGET_COPY_OUT_ODM)/etc/camera/CameraOemConfiguration.config \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/M_FaceAttribute_RGB.model:$(TARGET_COPY_OUT_ODM)/etc/camera/M_FaceAttribute_RGB.model \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/Vega_Attribute_Face_RGB.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Attribute_Face_RGB.model \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/Vega_Detect_FaceAnimal_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_FaceAnimal_Gray.model \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/Vega_Track_Animals_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_Animals_Gray.model \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/arcsat_fusion.config:$(TARGET_COPY_OUT_ODM)/etc/camera/arcsat_fusion.config \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/arcsoft_eis_configure:$(TARGET_COPY_OUT_ODM)/etc/camera/arcsoft_eis_configure \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/camera_engmode.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/camera_engmode.xml \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/cfr_bin/CFR_s5kjn5_giulia.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_s5kjn5_giulia.bin \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/conf_tuning_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/conf_tuning_params.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/config/camera_unit_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/camera_unit_config \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/config/camera_unit_feature_config.protobuf:$(TARGET_COPY_OUT_ODM)/etc/camera/config/camera_unit_feature_config.protobuf \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/config/imx355:$(TARGET_COPY_OUT_ODM)/etc/camera/config/imx355 \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/config/imx480:$(TARGET_COPY_OUT_ODM)/etc/camera/config/imx480 \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/config/imx906:$(TARGET_COPY_OUT_ODM)/etc/camera/config/imx906 \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/config/oplus_camera_algo_switch_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/oplus_camera_algo_switch_config \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/config/oplus_camera_algo_traversal_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/config/oplus_camera_algo_traversal_config.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/config/oplus_camera_aps_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/oplus_camera_aps_config \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/config/oplus_camera_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/oplus_camera_config \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/config/oplus_camera_preview_decision_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/config/oplus_camera_preview_decision_config.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/config/oplus_preview_decision_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/config/oplus_preview_decision_params.json \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/config/pickref_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/config/pickref_params.xml \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/config/quick_visibility_white_list:$(TARGET_COPY_OUT_ODM)/etc/camera/config/quick_visibility_white_list \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/config/s5kjn5_giulia:$(TARGET_COPY_OUT_ODM)/etc/camera/config/s5kjn5_giulia \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/config/video_beauty_default_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/video_beauty_default_config \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/eis_camera.vcfg:$(TARGET_COPY_OUT_ODM)/etc/camera/eis_camera.vcfg \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/facerestore/InitParams.json:$(TARGET_COPY_OUT_ODM)/etc/camera/facerestore/InitParams.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/fwk_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/fwk_config.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/mvg_sat_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/mvg_sat_config.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/oplus_camera_algo_traversal_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/oplus_camera_algo_traversal_config.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/camera/oplus_eis_camera.vcfg:$(TARGET_COPY_OUT_ODM)/etc/camera/oplus_eis_camera.vcfg \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/spectrum_test_data_golden:$(TARGET_COPY_OUT_ODM)/etc/camera/spectrum_test_data_golden \
     vendor/oneplus/giulia/proprietary/odm/etc/camera/tonemap/list.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/tonemap/list.txt \
     vendor/oneplus/giulia/proprietary/odm/etc/display/cwb_weightspos.json:$(TARGET_COPY_OUT_ODM)/etc/display/cwb_weightspos.json \
@@ -88,11 +70,12 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/etc/displaycolorfeaturecfg.xml:$(TARGET_COPY_OUT_ODM)/etc/displaycolorfeaturecfg.xml \
     vendor/oneplus/giulia/proprietary/odm/etc/dolby/display/dolby_vision.cfg:$(TARGET_COPY_OUT_ODM)/etc/dolby/display/dolby_vision.cfg \
     vendor/oneplus/giulia/proprietary/odm/etc/dolby/dolby_vision.cfg:$(TARGET_COPY_OUT_ODM)/etc/dolby/dolby_vision.cfg \
-    vendor/oneplus/giulia/proprietary/odm/etc/fusionlight_profile/fusionlight_Main_1_3.json:$(TARGET_COPY_OUT_ODM)/etc/fusionlight_profile/fusionlight_Main_1_3.json \
     vendor/oneplus/giulia/proprietary/odm/etc/init/hw/init.oplus.display.rc:$(TARGET_COPY_OUT_ODM)/etc/init/hw/init.oplus.display.rc \
     vendor/oneplus/giulia/proprietary/odm/etc/init/init.audio.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.audio.rc \
     vendor/oneplus/giulia/proprietary/odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc \
     vendor/oneplus/giulia/proprietary/odm/etc/init/vendor.oplus.hardware.displaypanelfeature-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.displaypanelfeature-service.rc \
+    vendor/oneplus/giulia/proprietary/odm/etc/libnfc-mtp-SN220.conf_23851:$(TARGET_COPY_OUT_ODM)/etc/libnfc-mtp-SN220.conf_23851 \
+    vendor/oneplus/giulia/proprietary/odm/etc/libnfc-mtp-SN220.conf_23867:$(TARGET_COPY_OUT_ODM)/etc/libnfc-mtp-SN220.conf_23867 \
     vendor/oneplus/giulia/proprietary/odm/etc/mixer_paths.xml:$(TARGET_COPY_OUT_ODM)/etc/mixer_paths.xml \
     vendor/oneplus/giulia/proprietary/odm/etc/oprec_audrec_params/oprec_audrec_config.txt:$(TARGET_COPY_OUT_ODM)/etc/oprec_audrec_params/oprec_audrec_config.txt \
     vendor/oneplus/giulia/proprietary/odm/etc/oprec_audrec_params/oprec_camback_calibration.bin:$(TARGET_COPY_OUT_ODM)/etc/oprec_audrec_params/oprec_camback_calibration.bin \
@@ -135,21 +118,17 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/etc/oprec_audrec_params/oprec_record_ID9_HE.txt:$(TARGET_COPY_OUT_ODM)/etc/oprec_audrec_params/oprec_record_ID9_HE.txt \
     vendor/oneplus/giulia/proprietary/odm/etc/resourcemanager.xml:$(TARGET_COPY_OUT_ODM)/etc/resourcemanager.xml \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/giulia_qrd_ois_system.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/giulia_qrd_ois_system.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/json_list:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/json_list \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_alsps.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_alsps.json \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_alsps_hw_tcs3720.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_alsps_hw_tcs3720.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_bmp5_0.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_bmp5_0.json \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_cct_rear.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_cct_rear.json \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_freefall.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_freefall.json \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_icm456xx_0.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_icm456xx_0.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_mmc56x3x.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_mmc56x3x.json \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_oplus_lay.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_oplus_lay.json \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_oplus_measurement.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_oplus_measurement.json \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_oplus_smart_prox.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_oplus_smart_prox.json \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lanai_mtp_pocket.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lanai_mtp_pocket.json \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/lux_aod.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/lux_aod.json \
     vendor/oneplus/giulia/proprietary/odm/etc/sensor/config/oplus_car_motion.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/config/oplus_car_motion.json \
-    vendor/oneplus/giulia/proprietary/odm/etc/sensor/sensor_config.json:$(TARGET_COPY_OUT_ODM)/etc/sensor/sensor_config.json \
     vendor/oneplus/giulia/proprietary/odm/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_ODM)/etc/usecaseKvManager.xml \
     vendor/oneplus/giulia/proprietary/odm/etc/wifi/kiwi/bdwlan.b0a:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/bdwlan.b0a \
     vendor/oneplus/giulia/proprietary/odm/etc/wifi/kiwi/bdwlan.b0c:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/bdwlan.b0c \
@@ -157,11 +136,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/etc/wifi/kiwi/bdwlan.b0i:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/bdwlan.b0i \
     vendor/oneplus/giulia/proprietary/odm/etc/wifi/kiwi/bdwlan.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/bdwlan.elf \
     vendor/oneplus/giulia/proprietary/odm/etc/wifi/kiwi/regdb.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/kiwi/regdb.bin \
-    vendor/oneplus/giulia/proprietary/odm/firmware/fastchg/23867/charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/23867/charging_hyper_mode_config.txt \
-    vendor/oneplus/giulia/proprietary/odm/firmware/fastchg/bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/bms_heating_config.txt \
-    vendor/oneplus/giulia/proprietary/odm/firmware/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/charging_thermal_config_default.txt \
-    vendor/oneplus/giulia/proprietary/odm/firmware/fastchg/silicon_x24_smart_chg_config_table.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/silicon_x24_smart_chg_config_table.txt \
-    vendor/oneplus/giulia/proprietary/odm/firmware/fastchg/smart_chg_config_table.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/smart_chg_config_table.txt \
     vendor/oneplus/giulia/proprietary/odm/firmware/sipa.bin:$(TARGET_COPY_OUT_ODM)/firmware/sipa.bin \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/FW_S3910_BOE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/FW_S3910_BOE.img \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23851/FW_S3910_BOE_FAE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/23851/FW_S3910_BOE_FAE.img \
@@ -187,33 +161,110 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23868/model.tflite:$(TARGET_COPY_OUT_ODM)/firmware/tp/23868/model.tflite \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23869/libaifilm.so:$(TARGET_COPY_OUT_ODM)/firmware/tp/23869/libaifilm.so \
     vendor/oneplus/giulia/proprietary/odm/firmware/tp/23869/model.tflite:$(TARGET_COPY_OUT_ODM)/firmware/tp/23869/model.tflite \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/CameraHWConfiguration.config:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/CameraHWConfiguration.config \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/CameraOemConfiguration.config:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/CameraOemConfiguration.config \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/camera_engmode.xml:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/camera_engmode.xml \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/cfr_bin/CFR_s5kjn5_giulia.bin:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/cfr_bin/CFR_s5kjn5_giulia.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/config/camera_unit_config:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/config/camera_unit_config \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/config/camera_unit_feature_config.protobuf:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/config/camera_unit_feature_config.protobuf \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/config/oplus_camera_algo_switch_config:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/config/oplus_camera_algo_switch_config \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/config/oplus_camera_algo_traversal_config.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/config/oplus_camera_algo_traversal_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/config/oplus_camera_aps_config:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/config/oplus_camera_aps_config \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/config/oplus_camera_config:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/config/oplus_camera_config \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/config/oplus_camera_preview_decision_config.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/config/oplus_camera_preview_decision_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/config/oplus_preview_decision_params.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/config/oplus_preview_decision_params.json \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/config/s5kjn5_giulia:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/config/s5kjn5_giulia \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/config/video_beauty_default_config:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/config/video_beauty_default_config \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/fwk_config.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/fwk_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/mvg_sat_config.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/mvg_sat_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/oplus_camera_algo_traversal_config.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/oplus_camera_algo_traversal_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/camera/oplus_eis_camera.vcfg:$(TARGET_COPY_OUT_ODM)/giulia/etc/camera/oplus_eis_camera.vcfg \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/fusionlight_profile/fusionlight_Main_1_3.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/fusionlight_profile/fusionlight_Main_1_3.json \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/sensor/config/json_list:$(TARGET_COPY_OUT_ODM)/giulia/etc/sensor/config/json_list \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/sensor/config/lanai_mtp_bmp5_0.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/sensor/config/lanai_mtp_bmp5_0.json \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/sensor/config/lanai_mtp_mmc56x3x.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/sensor/config/lanai_mtp_mmc56x3x.json \
+    vendor/oneplus/giulia/proprietary/odm/giulia/etc/sensor/sensor_config.json:$(TARGET_COPY_OUT_ODM)/giulia/etc/sensor/sensor_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giulia/firmware/fastchg/23867/charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/giulia/firmware/fastchg/23867/charging_hyper_mode_config.txt \
+    vendor/oneplus/giulia/proprietary/odm/giulia/firmware/fastchg/bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/giulia/firmware/fastchg/bms_heating_config.txt \
+    vendor/oneplus/giulia/proprietary/odm/giulia/firmware/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/giulia/firmware/fastchg/charging_thermal_config_default.txt \
+    vendor/oneplus/giulia/proprietary/odm/giulia/firmware/fastchg/silicon_x24_smart_chg_config_table.txt:$(TARGET_COPY_OUT_ODM)/giulia/firmware/fastchg/silicon_x24_smart_chg_config_table.txt \
+    vendor/oneplus/giulia/proprietary/odm/giulia/firmware/fastchg/smart_chg_config_table.txt:$(TARGET_COPY_OUT_ODM)/giulia/firmware/fastchg/smart_chg_config_table.txt \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/awb_parameter_qtech_s5kjn5_tele.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/awb_parameter_qtech_s5kjn5_tele.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/awb_parameter_sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/awb_parameter_sunny_imx355.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/awb_parameter_sunny_imx480.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/awb_parameter_sunny_imx480.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/awb_parameter_sunny_imx906.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/awb_parameter_sunny_imx906.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_tele.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_tele.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_tele_short.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_tele_short.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/com.qti.sensormodule.sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/com.qti.sensormodule.sunny_imx355.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/com.qti.sensormodule.sunny_imx480.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/com.qti.sensormodule.sunny_imx480.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/com.qti.sensormodule.sunny_imx906.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/com.qti.sensormodule.sunny_imx906.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/com.qti.tuned.default.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/com.qti.tuned.default.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/com.qti.tuned.qtech_s5kjn5_tele.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/com.qti.tuned.qtech_s5kjn5_tele.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/com.qti.tuned.sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/com.qti.tuned.sunny_imx355.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/com.qti.tuned.sunny_imx480.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/com.qti.tuned.sunny_imx480.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/com.qti.tuned.sunny_imx906.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/com.qti.tuned.sunny_imx906.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/libaecCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/libaecCustomParam_Cam0.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/libaecCustomParam_Cam1.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/libaecCustomParam_Cam1.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/libaecCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/libaecCustomParam_Cam2.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/libaecCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/libaecCustomParam_Cam3.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/libafCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/libafCustomParam_Cam0.bin \
+    vendor/oneplus/giulia/proprietary/odm/giulia/lib64/camera/libafCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/giulia/lib64/camera/libafCustomParam_Cam3.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/CameraHWConfiguration.config:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/CameraHWConfiguration.config \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/CameraOemConfiguration.config:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/CameraOemConfiguration.config \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/camera_engmode.xml:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/camera_engmode.xml \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/camera_unit_config:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/camera_unit_config \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/camera_unit_feature_config.protobuf:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/camera_unit_feature_config.protobuf \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/oplus_camera_algo_switch_config:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/oplus_camera_algo_switch_config \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/oplus_camera_algo_traversal_config.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/oplus_camera_algo_traversal_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/oplus_camera_aps_config:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/oplus_camera_aps_config \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/oplus_camera_config:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/oplus_camera_config \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/oplus_camera_preview_decision_config.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/oplus_camera_preview_decision_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/oplus_preview_decision_params.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/oplus_preview_decision_params.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/ov02b:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/ov02b \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/sr_params.xml:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/sr_params.xml \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/config/video_beauty_default_config:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/config/video_beauty_default_config \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/fwk_config.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/fwk_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/mvg_sat_config.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/mvg_sat_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/camera/oplus_eis_camera.vcfg:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/camera/oplus_eis_camera.vcfg \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/fusionlight_profile/fusionlight_Main_1_3.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/fusionlight_profile/fusionlight_Main_1_3.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/sensor/config/json_list:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/sensor/config/json_list \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/sensor/config/lanai_mtp_mmc56x3x.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/sensor/config/lanai_mtp_mmc56x3x.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/sensor/config/lanai_mtp_oplus_flight_scene.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/sensor/config/lanai_mtp_oplus_flight_scene.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/sensor/config/lanai_mtp_oplus_rotation_detect.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/sensor/config/lanai_mtp_oplus_rotation_detect.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/sensor/config/lanai_mtp_oplus_sleep.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/sensor/config/lanai_mtp_oplus_sleep.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/etc/sensor/sensor_config.json:$(TARGET_COPY_OUT_ODM)/giuliacn/etc/sensor/sensor_config.json \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/23851/charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/23851/charging_hyper_mode_config.txt \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/23851/silicon_x24_charging_hyper_mode_config.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/23851/silicon_x24_charging_hyper_mode_config.txt \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/bms_heating_config.txt \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/charging_thermal_config_default.txt \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/silicon_x24_bms_heating_config.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/silicon_x24_bms_heating_config.txt \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/firmware/fastchg/silicon_x24_smart_chg_config_table.txt:$(TARGET_COPY_OUT_ODM)/giuliacn/firmware/fastchg/silicon_x24_smart_chg_config_table.txt \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/awb_parameter_sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/awb_parameter_sunny_imx355.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/awb_parameter_sunny_imx480.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/awb_parameter_sunny_imx480.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/awb_parameter_sunny_imx906.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/awb_parameter_sunny_imx906.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/awb_parameter_sunny_ov02b.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/awb_parameter_sunny_ov02b.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/com.qti.sensormodule.sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/com.qti.sensormodule.sunny_imx355.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/com.qti.sensormodule.sunny_imx480.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/com.qti.sensormodule.sunny_imx480.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/com.qti.sensormodule.sunny_imx906.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/com.qti.sensormodule.sunny_imx906.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/com.qti.sensormodule.sunny_ov02b.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/com.qti.sensormodule.sunny_ov02b.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/com.qti.tuned.default.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/com.qti.tuned.default.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/com.qti.tuned.sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/com.qti.tuned.sunny_imx355.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/com.qti.tuned.sunny_imx480.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/com.qti.tuned.sunny_imx480.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/com.qti.tuned.sunny_imx906.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/com.qti.tuned.sunny_imx906.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/com.qti.tuned.sunny_ov02b.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/com.qti.tuned.sunny_ov02b.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/libaecCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/libaecCustomParam_Cam0.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/libaecCustomParam_Cam1.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/libaecCustomParam_Cam1.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/libaecCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/libaecCustomParam_Cam2.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/libaecCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/libaecCustomParam_Cam3.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/libafCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/libafCustomParam_Cam0.bin \
+    vendor/oneplus/giulia/proprietary/odm/giuliacn/lib64/camera/libafCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/giuliacn/lib64/camera/libafCustomParam_Cam3.bin \
     vendor/oneplus/giulia/proprietary/odm/lib64/camera/awb_parameter_default.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_default.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/awb_parameter_qtech_s5kjn5_tele.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_qtech_s5kjn5_tele.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/awb_parameter_sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_sunny_imx355.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/awb_parameter_sunny_imx480.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_sunny_imx480.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/awb_parameter_sunny_imx906.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/awb_parameter_sunny_imx906.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_tele.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_tele.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_tele_short.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_tele_short.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/com.qti.sensormodule.sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.sunny_imx355.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/com.qti.sensormodule.sunny_imx480.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.sunny_imx480.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/com.qti.sensormodule.sunny_imx906.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.sunny_imx906.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/com.qti.tuned.default.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.default.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/com.qti.tuned.qtech_s5kjn5_tele.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.qtech_s5kjn5_tele.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/com.qti.tuned.sunny_imx355.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.sunny_imx355.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/com.qti.tuned.sunny_imx480.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.sunny_imx480.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/com.qti.tuned.sunny_imx906.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.sunny_imx906.bin \
     vendor/oneplus/giulia/proprietary/odm/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigpreview.bin \
     vendor/oneplus/giulia/proprietary/odm/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigpreviewlite.bin \
     vendor/oneplus/giulia/proprietary/odm/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideo.bin \
     vendor/oneplus/giulia/proprietary/odm/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideolite.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/libaecCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libaecCustomParam_Cam0.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/libaecCustomParam_Cam1.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libaecCustomParam_Cam1.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/libaecCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libaecCustomParam_Cam2.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/libaecCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libaecCustomParam_Cam3.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/libafCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libafCustomParam_Cam0.bin \
     vendor/oneplus/giulia/proprietary/odm/lib64/camera/libafCustomParam_Cam1.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libafCustomParam_Cam1.bin \
     vendor/oneplus/giulia/proprietary/odm/lib64/camera/libafCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libafCustomParam_Cam2.bin \
-    vendor/oneplus/giulia/proprietary/odm/lib64/camera/libafCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libafCustomParam_Cam3.bin \
     vendor/oneplus/giulia/proprietary/odm/lib64/camera/libpdCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam0.bin \
     vendor/oneplus/giulia/proprietary/odm/lib64/camera/revision.txt:$(TARGET_COPY_OUT_ODM)/lib64/camera/revision.txt \
     vendor/oneplus/giulia/proprietary/odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_ODM)/vendor/etc/wifi/WCNSS_qcom_cfg.ini \
@@ -267,7 +318,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/giulia/proprietary/vendor/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider-service_64.rc \
     vendor/oneplus/giulia/proprietary/vendor/etc/init/vendor.qti.hardware.display.color-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.color-service.rc \
     vendor/oneplus/giulia/proprietary/vendor/etc/libnfc-nci-NXP.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci-NXP.conf \
-    vendor/oneplus/giulia/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
     vendor/oneplus/giulia/proprietary/vendor/etc/ltm_config_AA577_P_3_A0020_dsc_cmd_mode_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ltm_config_AA577_P_3_A0020_dsc_cmd_mode_panel.xml \
     vendor/oneplus/giulia/proprietary/vendor/etc/media_codecs_dolby_vision.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_dolby_vision.xml \
     vendor/oneplus/giulia/proprietary/vendor/etc/media_profiles_pineapple.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_pineapple.xml \
@@ -682,6 +732,7 @@ PRODUCT_PACKAGES += \
     com.qti.sensor.imx355 \
     com.qti.sensor.imx480 \
     com.qti.sensor.imx906 \
+    com.qti.sensor.ov02b \
     com.qti.sensor.s5kjn5_giulia \
     com.oplus.node.mvgsat \
     com.oplus.node.preview \
