@@ -696,6 +696,7 @@ PRODUCT_PACKAGES += \
     libqsegnet \
     libqshcamera \
     librcmask \
+    libsdm-brightnessaware-parser \
     libsdm-color \
     libsdm-colormgr-algo \
     libsdm-disp-vndapis \

@@ -8207,11 +8207,12 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libbinder",
                 "libdrm",
-                "libtinyxml2",
+                "libtinyxml2_1",
                 "libdisplaydebug",
                 "libhidlbase",
-                "android.frameworks.sensorservice@1.0",
                 "libdmabufheap",
+                "android.frameworks.sensorservice-V1-ndk",
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -9671,6 +9672,35 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libsdm-brightnessaware-parser",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libsdm-brightnessaware-parser.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libdisplaydebug",
+                "libjsoncpp",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libsdm-color",
     owner: "oneplus",
     strip: {
@@ -9790,12 +9820,11 @@ cc_prebuilt_library_shared {
                 "libhidltransport",
                 "libcutils",
                 "libminksocket_vendor",
-                "android.hardware.thermal@1.0",
-                "android.hardware.thermal@2.0",
                 "libqrtr",
                 "android.hardware.thermal-V1-ndk",
                 "libbinder",
                 "libbinder_ndk",
+                "libjsoncpp",
                 "libc++",
                 "libc",
                 "libm",
@@ -9853,7 +9882,7 @@ cc_prebuilt_library_shared {
                 "libdisplaydebug",
                 "libsdm-color",
                 "libbinder",
-                "libtinyxml2",
+                "libtinyxml2_1",
                 "libsdmutils",
                 "libdrm",
                 "libdigital-dimming",
